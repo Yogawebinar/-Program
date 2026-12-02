@@ -1,0 +1,579 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Yoga Webinar with Chiara Lucchesi | Beoneyoga</title>
+<meta name="description" content="Join Rishikesh-trained teacher Chiara Lucchesi for a free live yoga webinar: Hatha, Yin, breathwork and Yoga Nidra. Beginner friendly.">
+<meta property="og:title" content="Free Yoga Webinar with Chiara Lucchesi | Beoneyoga">
+<meta property="og:description" content="A holistic journey to help you feel more grounded, one day, one breath and one practice at a time.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#16302A">
+<link rel="icon" href="assets/logo.webp" type="image/webp">
+<link rel="preload" as="image" href="assets/intro-poster.jpg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F4EEE4}
+a{color:#1F3A32}a:hover{color:#7A5C26}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes breathe{0%{transform:scale(.86);opacity:.35}50%{transform:scale(1.06);opacity:.9}100%{transform:scale(.86);opacity:.35}}
+@keyframes clipfade{0%{opacity:0;transform:scale(1.1)}6%{opacity:1}33%{opacity:1}39%{opacity:0;transform:scale(1)}100%{opacity:0}}
+@keyframes inhale{0%,45%{opacity:1}50%,95%{opacity:0}100%{opacity:1}}
+@keyframes exhale{0%,45%{opacity:0}50%,95%{opacity:1}100%{opacity:0}}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(201,164,92,.55)}70%{box-shadow:0 0 0 16px rgba(201,164,92,0)}100%{box-shadow:0 0 0 0 rgba(201,164,92,0)}}
+.rise{opacity:0;animation:rise 1s cubic-bezier(.2,.7,.2,1) forwards}
+.d1{animation-delay:.15s}.d2{animation-delay:.35s}.d3{animation-delay:.55s}.d4{animation-delay:.75s}.d5{animation-delay:.95s}.d6{animation-delay:1.2s}
+.ring{animation:breathe 8s ease-in-out infinite}
+.ring2{animation:breathe 8s ease-in-out infinite;animation-delay:-2s}
+.clip{animation:clipfade 9s ease-in-out infinite;opacity:0}
+.c2{animation-delay:3s}.c3{animation-delay:6s}
+.inhale{animation:inhale 8s ease-in-out infinite}
+.exhale{animation:exhale 8s ease-in-out infinite}
+.track{animation:marquee 32s linear infinite}
+.float{animation:float 6s ease-in-out infinite}
+.pulse{animation:pulse 2.4s ease-out infinite}
+.card{transition:transform .35s ease, box-shadow .35s ease}
+.card:hover{transform:translateY(-6px);box-shadow:0 24px 48px -24px rgba(22,48,42,.35)}
+.btn{transition:transform .2s ease, filter .2s ease}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.05)}
+@keyframes spinslow{to{transform:rotate(360deg)}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes breatheicon{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}
+.spinslow{animation:spinslow 90s linear infinite}
+.iconspin svg{animation:spinslow 14s linear infinite}
+.iconbob{animation:bob 4s ease-in-out infinite}
+.iconbreathe{animation:breatheicon 5s ease-in-out infinite}
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .9s ease, transform .9s cubic-bezier(.2,.7,.2,1), box-shadow .35s ease}
+.reveal.on{opacity:1;transform:none;transition-delay:var(--d,0s)}
+.reveal.on:hover{transform:translateY(-8px);transition-delay:0s;box-shadow:0 30px 60px -30px rgba(22,48,42,.4)}
+.photo .zoom{transition:transform .8s ease}
+.card:hover .photo .zoom{transform:scale(1.08)}
+.bar{transform:scaleX(.15);transform-origin:left;transition:transform .6s ease}
+.card:hover .bar{transform:scaleX(1)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);grid-template-areas:"badge video" "copy video" "cta video";column-gap:56px;row-gap:26px;align-items:center}
+.hero-badge{grid-area:badge}.hero-copy{grid-area:copy;display:flex;flex-direction:column;gap:22px}.hero-video{grid-area:video;min-height:520px}.hero-cta{grid-area:cta;align-self:start}
+@media (max-width:900px){.hero-grid{column-gap:28px}.hero-video{min-height:0}.hero-seats{display:none}}
+@media (max-width:720px){
+.ab{padding:9px 14px!important;gap:4px 12px!important;font-size:13px!important}.ab-date,.ab-cta{display:none}
+.navbar{padding:12px 16px!important;flex-wrap:nowrap!important}.navbar .brand{font-size:21px!important}.navlink{display:none}
+.hero-grid{grid-template-columns:minmax(0,1fr) 40%;grid-template-areas:"badge badge" "copy video" "cta cta";column-gap:14px;row-gap:18px;padding:20px 16px 32px!important}
+.hero-badge{font-size:12.5px!important;padding:8px 14px 8px 8px!important;gap:6px 10px!important;border-radius:20px!important}
+.hero-copy{gap:12px}.hero-h1{font-size:clamp(1.85rem,8.4vw,2.6rem)!important;line-height:1.02!important}
+.hero-p{font-size:14px!important;line-height:1.55!important}
+.hero-frame{width:100%!important;aspect-ratio:3 / 4.6!important;border-radius:999px 999px 16px 16px!important}
+.hero-ring{width:150%!important;max-width:none!important}
+.hero-chip{left:50%!important;bottom:-12px!important;transform:translateX(-50%);padding:6px 12px!important;border-radius:12px!important;gap:6px!important}.hero-chip.float{animation:none}
+.chip-text{width:58px!important;height:20px!important;font-size:16px!important}
+.hero-cta{gap:14px!important}.hero-btn{flex:1 1 100%;padding:16px 20px!important}.hero-link{display:none}
+.hero-trust{gap:8px 16px!important;font-size:12.5px!important;padding-top:12px!important}
+.marquee{padding:14px 0!important}.marquee .track{font-size:22px!important;gap:32px!important}
+section > div[style*="max-width: 1240px"]{padding-left:18px!important;padding-right:18px!important}
+#practices,#instructor,#reviews,#register,#private{padding-top:64px!important;padding-bottom:64px!important}#webinar{padding-top:56px!important;padding-bottom:56px!important}.wb-card > a{flex:1 1 100%!important}
+#practices > div[style*="max-width"]{gap:40px!important}.mandala{width:420px;height:420px;margin-left:-210px!important;top:-80px!important}
+.strip{border-radius:24px!important;padding:18px!important;gap:10px 18px!important;font-size:14px!important}
+.wb-date{padding:48px 24px 32px!important;min-width:0!important;flex:1 1 100%!important}.wb-info{padding:8px 4px 12px!important}
+.inst-photo{width:300px!important;height:400px!important}
+.stats{gap:8px!important}.stats > div{padding:14px 10px!important}.stats > div span:first-child{font-size:22px!important}
+.reg-card{padding:24px!important}
+.logo{height:44px!important}.teach-card{width:130px!important;bottom:-20px!important;padding:6px 6px 8px!important}.teach-card img{height:140px!important}.teach-card figcaption{font-size:11px!important;padding-top:6px!important}.reg-photo{height:200px!important}.pv-photo{width:300px!important;height:380px!important}
+}
+input:focus{outline:2px solid #C9A45C;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.spinslow,.iconspin svg,.iconbob,.iconbreathe{animation:none!important}.reveal{opacity:1!important;transform:none!important;transition:none}.rise,.ring,.ring2,.clip,.inhale,.exhale,.track,.float,.pulse{animation:none!important;opacity:1}.c2,.c3{opacity:0!important}.exhale{opacity:0}}
+</style>
+<style>[hidden]{display:none!important}</style>
+</head>
+<body>
+<div style="font-family: 'Manrope', system-ui, sans-serif; color: #1F3A32; background: #F4EEE4; min-width: 0">
+
+<!-- ANNOUNCEMENT BAR -->
+<a href="#webinar" style="display: block; background: #C9A45C; color: #16302A; text-decoration: none">
+<div class="ab" style="max-width: 1240px; margin: 0 auto; padding: 12px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px 22px; font-size: 15px; text-align: center">
+<span style="display: inline-flex; align-items: center; gap: 10px; font-weight: 800; letter-spacing: .02em"><span class="pulse" style="width: 9px; height: 9px; border-radius: 50%; background: #16302A; display: inline-block"></span>Join our upcoming FREE yoga webinar</span>
+<span class="ab-date" style="font-weight: 600"><span data-f="dateLong"></span> · <span data-f="timeShort"></span> IST</span>
+<div data-show="upcoming" style="display: contents"><span style="font-weight: 600; background: rgba(22,48,42,.12); padding: 4px 12px; border-radius: 999px">Starts in <span data-cd="d">00</span>d <span data-cd="h">00</span>h <span data-cd="m">00</span>m <span data-cd="s">00</span>s</span></div>
+<span class="ab-cta" style="font-weight: 800; text-decoration: underline; text-underline-offset: 3px">Save my free seat →</span>
+</div>
+</a>
+
+<!-- NAV -->
+<header style="background: #16302A; color: #F4EEE4">
+<div class="navbar" style="max-width: 1240px; margin: 0 auto; padding: 22px 32px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap">
+<a href="#top" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #F4EEE4">
+<img class="logo" src="assets/logo.webp" alt="" style="height: 60px; width: auto; display: block">
+<span class="brand" style="font-family: 'Cormorant Garamond', serif; font-size: 26px; font-weight: 600; letter-spacing: .03em; color: #F4EEE4">Beoneyoga</span>
+</a>
+<nav aria-label="Main" style="display: flex; align-items: center; gap: 28px; flex-wrap: wrap; font-size: 14px">
+<a href="#practices" class="navlink" style="color: #D9D2C4; text-decoration: none">Practices</a>
+<a href="#instructor" class="navlink" style="color: #D9D2C4; text-decoration: none">Your guide</a>
+<a href="#reviews" class="navlink" style="color: #D9D2C4; text-decoration: none">Reviews</a>
+<a href="#private" class="navlink" style="color: #D9D2C4; text-decoration: none">1-on-1</a>
+<a href="#register" class="btn" style="background: #C9A45C; color: #16302A; text-decoration: none; font-weight: 700; padding: 12px 22px; border-radius: 999px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Join free</a>
+</nav>
+</div>
+</header>
+
+<!-- 1. HOOK / HERO -->
+<section id="top" style="background: #16302A; color: #F4EEE4; overflow: hidden; position: relative">
+<div class="hero-grid" style="max-width: 1240px; margin: 0 auto; padding: 64px 32px 88px">
+<a href="#webinar" class="rise d1 hero-badge" style="align-self: end; justify-self: start; display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; padding: 10px 18px 10px 12px; border: 1px solid rgba(201,164,92,.6); border-radius: 999px; background: rgba(201,164,92,.1); color: #F4EEE4; text-decoration: none; font-size: 14px">
+<span style="display: inline-flex; align-items: center; gap: 8px; background: #C9A45C; color: #16302A; font-weight: 800; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; padding: 6px 12px; border-radius: 999px"><span class="pulse" style="width: 8px; height: 8px; border-radius: 50%; background: #16302A; display: inline-block"></span>Free</span>
+<span style="font-weight: 700">Join our upcoming free yoga webinar</span>
+<span style="color: #C9A45C; font-weight: 600"><span data-f="dateShort"></span> · <span data-f="timeShort"></span> IST</span>
+</a>
+<div class="hero-copy">
+<h1 class="hero-h1" style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: clamp(3rem, 5.6vw, 5rem); line-height: 1.0; letter-spacing: -.01em">
+<span class="rise d2" style="display: block">Melt away stress</span>
+<span class="rise d3" style="display: block">in just <em style="color: #C9A45C; font-style: italic">60 minutes.</em></span>
+</h1>
+<p class="rise d4 hero-p" style="margin: 0; font-size: 18px; line-height: 1.65; color: #CFC8BA; max-width: 520px">A holistic journey to help you feel more grounded, one day, one breath and one practice at a time. Join Chiara Lucchesi of Beoneyoga live and free, even if you've never done yoga before.</p>
+</div>
+
+<!-- Intro video -->
+<div class="hero-video" style="position: relative; display: flex; justify-content: center; align-items: center">
+<div class="ring hero-ring" style="position: absolute; width: 480px; max-width: 120%; aspect-ratio: 1; border-radius: 50%; border: 1px solid rgba(201,164,92,.45)"></div>
+<div class="ring2 hero-ring" style="position: absolute; width: 400px; max-width: 105%; aspect-ratio: 1; border-radius: 50%; border: 1px solid rgba(201,164,92,.3)"></div>
+<div class="rise d3 hero-frame" style="position: relative; width: 340px; max-width: 100%; aspect-ratio: 17 / 24; border-radius: 999px 999px 24px 24px; overflow: hidden; background: #24453B; box-shadow: 0 40px 80px -30px rgba(0,0,0,.6)">
+<video id="intro-video" src="assets/intro.mp4" poster="assets/intro-poster.jpg" autoplay muted loop playsinline preload="auto" fetchpriority="high" aria-label="Chiara Lucchesi playing a singing bowl by the river" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%"></video>
+</div>
+<div class="float hero-chip" style="position: absolute; left: 0; bottom: 48px; background: #F4EEE4; color: #16302A; border-radius: 18px; padding: 14px 20px; box-shadow: 0 20px 40px -18px rgba(0,0,0,.5); display: flex; align-items: center; gap: 12px">
+<span class="ring" style="width: 12px; height: 12px; border-radius: 50%; background: #8FA68E; display: inline-block"></span>
+<span class="chip-text" style="position: relative; display: inline-block; width: 86px; height: 26px; font-family: 'Cormorant Garamond', serif; font-size: 22px; font-style: italic">
+<span class="inhale" style="position: absolute; left: 0; top: 0">Inhale…</span>
+<span class="exhale" style="position: absolute; left: 0; top: 0">Exhale…</span>
+</span>
+</div>
+</div>
+
+<div class="hero-cta" style="display: flex; flex-direction: column; gap: 24px">
+<div class="rise d5" style="display: flex; flex-wrap: wrap; gap: 14px; align-items: center">
+<a href="#register" class="btn hero-btn" style="background: #C9A45C; color: #16302A; text-decoration: none; font-weight: 700; font-size: 16px; padding: 18px 32px; border-radius: 999px; min-height: 52px; box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; gap: 10px">Yes, save my free seat
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<a href="#practices" class="hero-link" style="color: #F4EEE4; font-size: 15px; font-weight: 600; text-decoration: none; padding: 14px 8px; border-bottom: 1px solid rgba(244,238,228,.35)">See what you'll learn</a>
+</div>
+<div class="rise d6 hero-trust" style="display: flex; flex-wrap: wrap; gap: 10px 26px; padding-top: 14px; border-top: 1px solid rgba(244,238,228,.14); font-size: 14px; color: #CFC8BA">
+<span style="display: inline-flex; align-items: center; gap: 8px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C9A45C" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>60 minutes, live</span>
+<span style="display: inline-flex; align-items: center; gap: 8px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C9A45C" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="2"></rect><path d="M8 21h8"></path></svg>Live online</span>
+<span style="display: inline-flex; align-items: center; gap: 8px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C9A45C" stroke-width="1.8" aria-hidden="true"><path d="M5 12l4 4 10-10"></path></svg>All levels welcome</span>
+</div>
+</div>
+</div>
+
+<!-- Marquee -->
+<div class="marquee" style="border-top: 1px solid rgba(244,238,228,.12); background: #122823; overflow: hidden; padding: 22px 0" aria-hidden="true">
+<div class="track" style="display: flex; gap: 56px; width: max-content; font-family: 'Cormorant Garamond', serif; font-size: 30px; font-style: italic; color: #D9D2C4; white-space: nowrap">
+<span>Hatha Yoga</span><span style="color: #C9A45C">✦</span><span>Yin Yoga</span><span style="color: #C9A45C">✦</span><span>Breathwork &amp; Pranayama</span><span style="color: #C9A45C">✦</span><span>Yoga Nidra</span><span style="color: #C9A45C">✦</span><span>Hatha Yoga</span><span style="color: #C9A45C">✦</span><span>Yin Yoga</span><span style="color: #C9A45C">✦</span><span>Breathwork &amp; Pranayama</span><span style="color: #C9A45C">✦</span><span>Yoga Nidra</span><span style="color: #C9A45C">✦</span>
+<span>Hatha Yoga</span><span style="color: #C9A45C">✦</span><span>Yin Yoga</span><span style="color: #C9A45C">✦</span><span>Breathwork &amp; Pranayama</span><span style="color: #C9A45C">✦</span><span>Yoga Nidra</span><span style="color: #C9A45C">✦</span><span>Hatha Yoga</span><span style="color: #C9A45C">✦</span><span>Yin Yoga</span><span style="color: #C9A45C">✦</span><span>Breathwork &amp; Pranayama</span><span style="color: #C9A45C">✦</span><span>Yoga Nidra</span><span style="color: #C9A45C">✦</span>
+</div>
+</div>
+</section>
+
+<!-- 2. FOUR PRACTICES -->
+<section id="practices" style="position: relative; overflow: hidden; padding: 120px 0 112px; background: #F4EEE4">
+<svg class="spinslow mandala" width="640" height="640" viewBox="0 0 400 400" fill="none" stroke="#C9A45C" stroke-width=".8" aria-hidden="true" style="position: absolute; left: 50%; top: -120px; margin-left: -320px; opacity: .35"><ellipse cx="200" cy="110" rx="34" ry="90" transform="rotate(0 200 200)"></ellipse><ellipse cx="200" cy="110" rx="34" ry="90" transform="rotate(30 200 200)"></ellipse><ellipse cx="200" cy="110" rx="34" ry="90" transform="rotate(60 200 200)"></ellipse><ellipse cx="200" cy="110" rx="34" ry="90" transform="rotate(90 200 200)"></ellipse><ellipse cx="200" cy="110" rx="34" ry="90" transform="rotate(120 200 200)"></ellipse><ellipse cx="200" cy="110" rx="34" ry="90" transform="rotate(150 200 200)"></ellipse><ellipse cx="200" cy="110" rx="34" ry="90" transform="rotate(180 200 200)"></ellipse><ellipse cx="200" cy="110" rx="34" ry="90" transform="rotate(210 200 200)"></ellipse><ellipse cx="200" cy="110" rx="34" ry="90" transform="rotate(240 200 200)"></ellipse><ellipse cx="200" cy="110" rx="34" ry="90" transform="rotate(270 200 200)"></ellipse><ellipse cx="200" cy="110" rx="34" ry="90" transform="rotate(300 200 200)"></ellipse><ellipse cx="200" cy="110" rx="34" ry="90" transform="rotate(330 200 200)"></ellipse><ellipse cx="200" cy="150" rx="20" ry="50" transform="rotate(15 200 200)"></ellipse><ellipse cx="200" cy="150" rx="20" ry="50" transform="rotate(45 200 200)"></ellipse><ellipse cx="200" cy="150" rx="20" ry="50" transform="rotate(75 200 200)"></ellipse><ellipse cx="200" cy="150" rx="20" ry="50" transform="rotate(105 200 200)"></ellipse><ellipse cx="200" cy="150" rx="20" ry="50" transform="rotate(135 200 200)"></ellipse><ellipse cx="200" cy="150" rx="20" ry="50" transform="rotate(165 200 200)"></ellipse><ellipse cx="200" cy="150" rx="20" ry="50" transform="rotate(195 200 200)"></ellipse><ellipse cx="200" cy="150" rx="20" ry="50" transform="rotate(225 200 200)"></ellipse><ellipse cx="200" cy="150" rx="20" ry="50" transform="rotate(255 200 200)"></ellipse><ellipse cx="200" cy="150" rx="20" ry="50" transform="rotate(285 200 200)"></ellipse><ellipse cx="200" cy="150" rx="20" ry="50" transform="rotate(315 200 200)"></ellipse><ellipse cx="200" cy="150" rx="20" ry="50" transform="rotate(345 200 200)"></ellipse><circle cx="200" cy="200" r="190"></circle><circle cx="200" cy="200" r="60"></circle><circle cx="200" cy="200" r="24"></circle></svg>
+<div style="position: relative; max-width: 1240px; margin: 0 auto; padding: 0 32px; display: flex; flex-direction: column; gap: 64px">
+<div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 18px">
+<div class="iconbreathe" style="width: 64px; height: 64px; border-radius: 50%; border: 1px solid #C9A45C; display: flex; align-items: center; justify-content: center; color: #7A5C26; background: #FBF8F2">
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" aria-hidden="true"><path d="M16 6c-3 4-3 10 0 14 3-4 3-10 0-14z"></path><path d="M16 20c-4-1-8-4-9-9 4 0 7 3 9 9z"></path><path d="M16 20c4-1 8-4 9-9-4 0-7 3-9 9z"></path><path d="M6 24h20"></path></svg>
+</div>
+<span style="font-size: 13px; letter-spacing: .2em; text-transform: uppercase; color: #7A5C26; font-weight: 700">What Chiara teaches</span>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: clamp(2.6rem, 4.6vw, 4.2rem); line-height: 1.02; max-width: 760px">Four practices, <em style="color: #7A5C26">one</em> grounded you.</h2>
+<p style="margin: 0; max-width: 560px; font-size: 17px; line-height: 1.7; color: #4E5F57">In one session you'll get a taste of each, so you can find the practice that fits your body and your day.</p>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 22px">
+<article class="card reveal" style="--d: 0.00s; position: relative; background: #FBF8F2; border: 1px solid #E3DACB; border-radius: 28px; padding: 14px 14px 26px; display: flex; flex-direction: column; gap: 20px; overflow: hidden">
+<div class="photo" style="position: relative; height: 280px; border-radius: 999px 999px 18px 18px; background: #DCE3D6; overflow: hidden">
+<img class="zoom" src="assets/hatha-yoga.webp" alt="Chiara holding a balancing yoga posture by a rock face" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%">
+<span style="position: absolute; left: 18px; bottom: 14px; font-family: 'Cormorant Garamond', serif; font-size: 72px; line-height: 1; font-weight: 600; color: #FBF8F2; text-shadow: 0 2px 18px rgba(0,0,0,.45)">01</span>
+</div>
+<div class="iconspin" style="position: absolute; top: 250px; right: 28px; width: 60px; height: 60px; border-radius: 50%; background: #5F7F66; color: #FBF8F2; display: flex; align-items: center; justify-content: center; box-shadow: 0 12px 24px -10px rgba(22,48,42,.5); border: 4px solid #FBF8F2"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"></circle><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"></path></svg></div>
+<div style="padding: 0 10px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: #7A5C26; font-weight: 700">Strength &amp; balance</span>
+<h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 32px; font-weight: 600; line-height: 1.05">Hatha Yoga</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4E5F57">Slow, steady postures that build strength, balance and good alignment from the ground up.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; padding-top: 4px"><span style="font-size: 12px; font-weight: 600; color: #1F3A32; background: #F4EEE4; border: 1px solid #E3DACB; padding: 6px 10px; border-radius: 999px">Posture</span><span style="font-size: 12px; font-weight: 600; color: #1F3A32; background: #F4EEE4; border: 1px solid #E3DACB; padding: 6px 10px; border-radius: 999px">Strength</span><span style="font-size: 12px; font-weight: 600; color: #1F3A32; background: #F4EEE4; border: 1px solid #E3DACB; padding: 6px 10px; border-radius: 999px">Balance</span></div>
+</div>
+<div class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 100%; background: #5F7F66"></div>
+</article>
+<article class="card reveal" style="--d: 0.12s; position: relative; background: #FBF8F2; border: 1px solid #E3DACB; border-radius: 28px; padding: 14px 14px 26px; display: flex; flex-direction: column; gap: 20px; overflow: hidden">
+<div class="photo" style="position: relative; height: 280px; border-radius: 999px 999px 18px 18px; background: #E8DCC8; overflow: hidden">
+<img class="zoom" src="assets/yin-yoga.webp" alt="Chiara in a gentle backbend beside the Ganges" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 35%">
+<span style="position: absolute; left: 18px; bottom: 14px; font-family: 'Cormorant Garamond', serif; font-size: 72px; line-height: 1; font-weight: 600; color: #FBF8F2; text-shadow: 0 2px 18px rgba(0,0,0,.45)">02</span>
+</div>
+<div class="iconbob" style="position: absolute; top: 250px; right: 28px; width: 60px; height: 60px; border-radius: 50%; background: #B08A47; color: #FBF8F2; display: flex; align-items: center; justify-content: center; box-shadow: 0 12px 24px -10px rgba(22,48,42,.5); border: 4px solid #FBF8F2"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg></div>
+<div style="padding: 0 10px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: #7A5C26; font-weight: 700">Release &amp; restore</span>
+<h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 32px; font-weight: 600; line-height: 1.05">Yin Yoga</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4E5F57">Long, quiet holds that melt deep tension in the hips, back and joints.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; padding-top: 4px"><span style="font-size: 12px; font-weight: 600; color: #1F3A32; background: #F4EEE4; border: 1px solid #E3DACB; padding: 6px 10px; border-radius: 999px">Flexibility</span><span style="font-size: 12px; font-weight: 600; color: #1F3A32; background: #F4EEE4; border: 1px solid #E3DACB; padding: 6px 10px; border-radius: 999px">Joint health</span><span style="font-size: 12px; font-weight: 600; color: #1F3A32; background: #F4EEE4; border: 1px solid #E3DACB; padding: 6px 10px; border-radius: 999px">Calm</span></div>
+</div>
+<div class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 100%; background: #B08A47"></div>
+</article>
+<article class="card reveal" style="--d: 0.24s; position: relative; background: #FBF8F2; border: 1px solid #E3DACB; border-radius: 28px; padding: 14px 14px 26px; display: flex; flex-direction: column; gap: 20px; overflow: hidden">
+<div class="photo" style="position: relative; height: 280px; border-radius: 999px 999px 18px 18px; background: #D5DDD8; overflow: hidden">
+<img class="zoom" src="assets/breathwork.webp" alt="Chiara in seated meditation beside a waterfall" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%">
+<span style="position: absolute; left: 18px; bottom: 14px; font-family: 'Cormorant Garamond', serif; font-size: 72px; line-height: 1; font-weight: 600; color: #FBF8F2; text-shadow: 0 2px 18px rgba(0,0,0,.45)">03</span>
+</div>
+<div class="iconbreathe" style="position: absolute; top: 250px; right: 28px; width: 60px; height: 60px; border-radius: 50%; background: #5E7E8C; color: #FBF8F2; display: flex; align-items: center; justify-content: center; box-shadow: 0 12px 24px -10px rgba(22,48,42,.5); border: 4px solid #FBF8F2"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M3 8h11a3 3 0 1 0-3-3"></path><path d="M3 12h16a3 3 0 1 1-3 3"></path><path d="M3 16h7"></path></svg></div>
+<div style="padding: 0 10px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: #7A5C26; font-weight: 700">Breath &amp; energy</span>
+<h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 32px; font-weight: 600; line-height: 1.05">Breathwork &amp; Pranayama</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4E5F57">Breathing techniques that steady your nervous system and bring calm focus in minutes.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; padding-top: 4px"><span style="font-size: 12px; font-weight: 600; color: #1F3A32; background: #F4EEE4; border: 1px solid #E3DACB; padding: 6px 10px; border-radius: 999px">Less anxiety</span><span style="font-size: 12px; font-weight: 600; color: #1F3A32; background: #F4EEE4; border: 1px solid #E3DACB; padding: 6px 10px; border-radius: 999px">Focus</span><span style="font-size: 12px; font-weight: 600; color: #1F3A32; background: #F4EEE4; border: 1px solid #E3DACB; padding: 6px 10px; border-radius: 999px">Energy</span></div>
+</div>
+<div class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 100%; background: #5E7E8C"></div>
+</article>
+<article class="card reveal" style="--d: 0.36s; position: relative; background: #FBF8F2; border: 1px solid #E3DACB; border-radius: 28px; padding: 14px 14px 26px; display: flex; flex-direction: column; gap: 20px; overflow: hidden">
+<div class="photo" style="position: relative; height: 280px; border-radius: 999px 999px 18px 18px; background: #E4D8CF; overflow: hidden">
+<img class="zoom" src="assets/yoga-nidra.webp" alt="Chiara resting in deep relaxation beside a stream" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%">
+<span style="position: absolute; left: 18px; bottom: 14px; font-family: 'Cormorant Garamond', serif; font-size: 72px; line-height: 1; font-weight: 600; color: #FBF8F2; text-shadow: 0 2px 18px rgba(0,0,0,.45)">04</span>
+</div>
+<div class="iconbob" style="position: absolute; top: 250px; right: 28px; width: 60px; height: 60px; border-radius: 50%; background: #A36C57; color: #FBF8F2; display: flex; align-items: center; justify-content: center; box-shadow: 0 12px 24px -10px rgba(22,48,42,.5); border: 4px solid #FBF8F2"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18c3 2 9 2 12-1"></path><path d="M3 14c2 1.5 6 1.5 8 0"></path><path d="M14 4h5l-5 6h5"></path></svg></div>
+<div style="padding: 0 10px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: #7A5C26; font-weight: 700">Deep rest</span>
+<h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 32px; font-weight: 600; line-height: 1.05">Yoga Nidra</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4E5F57">Guided “yogic sleep”: deep, conscious rest that relaxes the whole body and quiets the mind.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; padding-top: 4px"><span style="font-size: 12px; font-weight: 600; color: #1F3A32; background: #F4EEE4; border: 1px solid #E3DACB; padding: 6px 10px; border-radius: 999px">Better sleep</span><span style="font-size: 12px; font-weight: 600; color: #1F3A32; background: #F4EEE4; border: 1px solid #E3DACB; padding: 6px 10px; border-radius: 999px">Stress relief</span><span style="font-size: 12px; font-weight: 600; color: #1F3A32; background: #F4EEE4; border: 1px solid #E3DACB; padding: 6px 10px; border-radius: 999px">Rest</span></div>
+</div>
+<div class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 100%; background: #A36C57"></div>
+</article>
+</div>
+
+<div class="strip" style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 14px 28px; padding: 22px 28px; border-radius: 999px; background: #16302A; color: #F4EEE4; font-size: 15px; align-self: center">
+<span style="display: inline-flex; align-items: center; gap: 8px"><span style="color: #C9A45C">✦</span>All four in one free live session</span>
+<span style="display: inline-flex; align-items: center; gap: 8px"><span style="color: #C9A45C">✦</span>Beginner friendly</span>
+<a href="#webinar" class="btn" style="background: #C9A45C; color: #16302A; text-decoration: none; font-weight: 700; padding: 12px 22px; border-radius: 999px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">See the date →</a>
+</div>
+</div>
+</section>
+
+<!-- 3. INSTRUCTOR -->
+<section id="instructor" style="background: #E9E1D3; padding: 112px 0">
+<div style="max-width: 1240px; margin: 0 auto; padding: 0 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 72px">
+<div style="flex: 1 1 380px; min-width: 0; display: flex; justify-content: center; position: relative">
+<div class="inst-photo" style="position: absolute; width: 420px; max-width: 100%; height: 560px; border-radius: 999px 999px 28px 28px; border: 1px solid #B89A62; transform: translate(18px, 18px)"></div>
+<div class="inst-photo" style="position: relative; width: 420px; max-width: 100%; height: 560px; border-radius: 999px 999px 28px 28px; overflow: hidden; background: #C9D2C3">
+<img src="assets/chiara.webp" alt="Chiara Lucchesi meditating in a garden with singing bowls" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%">
+</div>
+<figure class="teach-card float" style="position: absolute; left: 0; bottom: -28px; margin: 0; width: 200px; background: #FBF8F2; border-radius: 20px; padding: 8px 8px 12px; box-shadow: 0 24px 48px -20px rgba(22,48,42,.45)">
+<img src="assets/class-teaching.webp" alt="Chiara guiding a student with a singing bowl" loading="lazy" style="display: block; width: 100%; height: 220px; object-fit: cover; border-radius: 14px">
+<figcaption style="padding: 10px 6px 0; font-size: 13px; font-weight: 600; color: #1F3A32">Teaching in Rishikesh</figcaption>
+</figure>
+</div>
+<div style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<span style="font-size: 13px; letter-spacing: .18em; text-transform: uppercase; color: #7A5C26; font-weight: 700">Meet your guide</span>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: clamp(2.4rem, 4vw, 3.6rem); line-height: 1.05">Chiara Lucchesi</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.75; color: #3E4F47">Chiara is a Rishikesh-trained yoga teacher with 5 years of experience guiding students through Hatha, Yin, breathwork and Yoga Nidra. Trained in the Himalayan foothills where yoga was born, she blends traditional practice with a warm, modern approach, so every student feels safe, supported and seen.</p>
+<blockquote style="margin: 0; padding: 4px 0 4px 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 28px; line-height: 1.35; color: #1F3A32">“One day, one breath, one practice at a time.”</blockquote>
+<div class="stats" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; padding-top: 8px">
+<div style="background: #F4EEE4; border-radius: 18px; padding: 20px; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 34px; font-weight: 600">5+</span>
+<span style="font-size: 13px; color: #4E5F57">Years teaching</span>
+</div>
+<div style="background: #F4EEE4; border-radius: 18px; padding: 20px; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 34px; font-weight: 600">Rishikesh</span>
+<span style="font-size: 13px; color: #4E5F57">Where she trained</span>
+</div>
+<div style="background: #F4EEE4; border-radius: 18px; padding: 20px; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 34px; font-weight: 600">4</span>
+<span style="font-size: 13px; color: #4E5F57">Practices she teaches</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 4. GOOGLE REVIEWS -->
+<section id="reviews" style="padding: 112px 0">
+<div style="max-width: 1240px; margin: 0 auto; padding: 0 32px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<span style="font-size: 13px; letter-spacing: .18em; text-transform: uppercase; color: #7A5C26; font-weight: 700">Loved by students</span>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: clamp(2.4rem, 4vw, 3.6rem); line-height: 1.05">Kind words on Google</h2>
+</div>
+<div style="display: flex; align-items: center; gap: 18px; background: #FBF8F2; border: 1px solid #E3DACB; border-radius: 20px; padding: 18px 24px">
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 44px; font-weight: 600; line-height: 1">4.8</span>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; gap: 3px" role="img" aria-label="Rated 4.8 out of 5 on Google">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="#C9A45C" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21.1l1.4-7L2 9.3l7-.8z"></path></svg>
+<svg width="18" height="18" viewBox="0 0 24 24" fill="#C9A45C" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21.1l1.4-7L2 9.3l7-.8z"></path></svg>
+<svg width="18" height="18" viewBox="0 0 24 24" fill="#C9A45C" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21.1l1.4-7L2 9.3l7-.8z"></path></svg>
+<svg width="18" height="18" viewBox="0 0 24 24" fill="#C9A45C" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21.1l1.4-7L2 9.3l7-.8z"></path></svg>
+<svg width="18" height="18" viewBox="0 0 24 24" fill="#C9A45C" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21.1l1.4-7L2 9.3l7-.8z"></path></svg>
+</div>
+<span style="font-size: 13px; color: #4E5F57">Google rating</span>
+</div>
+</div>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 20px">
+
+<article class="card" style="background: #FBF8F2; border: 1px solid #E3DACB; border-radius: 24px; padding: 32px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; gap: 3px" role="img" aria-label="5 out of 5 stars">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="#C9A45C" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21.1l1.4-7L2 9.3l7-.8z"></path></svg>
+<svg width="16" height="16" viewBox="0 0 24 24" fill="#C9A45C" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21.1l1.4-7L2 9.3l7-.8z"></path></svg>
+<svg width="16" height="16" viewBox="0 0 24 24" fill="#C9A45C" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21.1l1.4-7L2 9.3l7-.8z"></path></svg>
+<svg width="16" height="16" viewBox="0 0 24 24" fill="#C9A45C" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21.1l1.4-7L2 9.3l7-.8z"></path></svg>
+<svg width="16" height="16" viewBox="0 0 24 24" fill="#C9A45C" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21.1l1.4-7L2 9.3l7-.8z"></path></svg>
+</div>
+<p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 22px; line-height: 1.45; flex-grow: 1">“Yoga classes with Chiara have been FANTASTIC!!! She deeply cares about her clients and their well being. I would highly recommend her services. They are also very reasonably priced, especially considering I receive one-on-one personalized &amp; private instruction. I love the sessions with Chiara so much and find them so very beneficial that I have switched from one session per week to four sessions a week. Keep up the great work Chiara!!! Thank You &amp; Best Wishes, Art Norins (San Francisco Bay Area, CA USA)”</p>
+<div style="display: flex; align-items: center; gap: 12px; padding-top: 16px; border-top: 1px solid #E3DACB">
+<div style="width: 44px; height: 44px; border-radius: 50%; background: #8FA68E; color: #16302A; display: flex; align-items: center; justify-content: center; font-weight: 700">A</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<span style="font-weight: 700; font-size: 15px">Art Norins</span>
+<span style="font-size: 13px; color: #4E5F57">Google review · a year ago</span>
+</div>
+</div>
+</article>
+
+<article class="card" style="background: #FBF8F2; border: 1px solid #E3DACB; border-radius: 24px; padding: 32px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; gap: 3px" role="img" aria-label="5 out of 5 stars">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="#C9A45C" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21.1l1.4-7L2 9.3l7-.8z"></path></svg>
+<svg width="16" height="16" viewBox="0 0 24 24" fill="#C9A45C" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21.1l1.4-7L2 9.3l7-.8z"></path></svg>
+<svg width="16" height="16" viewBox="0 0 24 24" fill="#C9A45C" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21.1l1.4-7L2 9.3l7-.8z"></path></svg>
+<svg width="16" height="16" viewBox="0 0 24 24" fill="#C9A45C" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21.1l1.4-7L2 9.3l7-.8z"></path></svg>
+<svg width="16" height="16" viewBox="0 0 24 24" fill="#C9A45C" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21.1l1.4-7L2 9.3l7-.8z"></path></svg>
+</div>
+<p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 22px; line-height: 1.45; flex-grow: 1">“Hi Chiara.. it was truly a wonderful session we experienced last evening.. it was so calming; your voice took us to the top of level.. the different frequencies of sound created a harmonious ambience inside and outside . I really felt better after finishing of the session.. thank you so much”</p>
+<div style="display: flex; align-items: center; gap: 12px; padding-top: 16px; border-top: 1px solid #E3DACB">
+<div style="width: 44px; height: 44px; border-radius: 50%; background: #8FA68E; color: #16302A; display: flex; align-items: center; justify-content: center; font-weight: 700">M</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<span style="font-weight: 700; font-size: 15px">Madhubanty Dey</span>
+<span style="font-size: 13px; color: #4E5F57">Google review · a year ago</span>
+</div>
+</div>
+</article>
+
+<article class="card" style="background: #FBF8F2; border: 1px solid #E3DACB; border-radius: 24px; padding: 32px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; gap: 3px" role="img" aria-label="5 out of 5 stars">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="#C9A45C" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21.1l1.4-7L2 9.3l7-.8z"></path></svg>
+<svg width="16" height="16" viewBox="0 0 24 24" fill="#C9A45C" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21.1l1.4-7L2 9.3l7-.8z"></path></svg>
+<svg width="16" height="16" viewBox="0 0 24 24" fill="#C9A45C" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21.1l1.4-7L2 9.3l7-.8z"></path></svg>
+<svg width="16" height="16" viewBox="0 0 24 24" fill="#C9A45C" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21.1l1.4-7L2 9.3l7-.8z"></path></svg>
+<svg width="16" height="16" viewBox="0 0 24 24" fill="#C9A45C" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21.1l1.4-7L2 9.3l7-.8z"></path></svg>
+</div>
+<p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 22px; line-height: 1.45; flex-grow: 1">“If you are looking for an exceptional and lovely yoga instructor, I highly recommend Chiara. …”</p>
+<div style="display: flex; align-items: center; gap: 12px; padding-top: 16px; border-top: 1px solid #E3DACB">
+<div style="width: 44px; height: 44px; border-radius: 50%; background: #8FA68E; color: #16302A; display: flex; align-items: center; justify-content: center; font-weight: 700">A</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<span style="font-weight: 700; font-size: 15px">Anja Hajdukovic</span>
+<span style="font-size: 13px; color: #4E5F57">Google review · 2 years ago</span>
+</div>
+</div>
+</article>
+
+<article class="card" style="background: #FBF8F2; border: 1px solid #E3DACB; border-radius: 24px; padding: 32px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; gap: 3px" role="img" aria-label="5 out of 5 stars">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="#C9A45C" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21.1l1.4-7L2 9.3l7-.8z"></path></svg>
+<svg width="16" height="16" viewBox="0 0 24 24" fill="#C9A45C" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21.1l1.4-7L2 9.3l7-.8z"></path></svg>
+<svg width="16" height="16" viewBox="0 0 24 24" fill="#C9A45C" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21.1l1.4-7L2 9.3l7-.8z"></path></svg>
+<svg width="16" height="16" viewBox="0 0 24 24" fill="#C9A45C" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21.1l1.4-7L2 9.3l7-.8z"></path></svg>
+<svg width="16" height="16" viewBox="0 0 24 24" fill="#C9A45C" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21.1l1.4-7L2 9.3l7-.8z"></path></svg>
+</div>
+<p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 22px; line-height: 1.45; flex-grow: 1">“Sound Bath Flow with Chiara – A Beautiful Experience. I joined the Sound Bath Flow with Chiara and it was truly peaceful and relaxing. …”</p>
+<div style="display: flex; align-items: center; gap: 12px; padding-top: 16px; border-top: 1px solid #E3DACB">
+<div style="width: 44px; height: 44px; border-radius: 50%; background: #8FA68E; color: #16302A; display: flex; align-items: center; justify-content: center; font-weight: 700">D</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<span style="font-weight: 700; font-size: 15px">Dharma Swasti</span>
+<span style="font-size: 13px; color: #4E5F57">Google review · a year ago</span>
+</div>
+</div>
+</article>
+
+</div>
+
+<div style="display: flex; justify-content: center">
+<a href="https://share.google/chFdcQTISBRpvl44v" target="_blank" rel="noopener" class="btn" style="border: 1.5px solid #1F3A32; color: #1F3A32; text-decoration: none; font-weight: 700; padding: 14px 28px; border-radius: 999px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px">Read all reviews on Google
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"></path></svg></a>
+</div>
+</div>
+</section>
+
+<!-- 1-ON-1 SESSIONS -->
+<section id="private" style="background: #16302A; color: #F4EEE4; padding: 112px 0; position: relative; overflow: hidden">
+<div class="ring2" style="position: absolute; left: -180px; bottom: -180px; width: 520px; height: 520px; border-radius: 50%; border: 1px solid rgba(201,164,92,.3)" aria-hidden="true"></div>
+<div style="position: relative; max-width: 1240px; margin: 0 auto; padding: 0 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 64px">
+<div style="flex: 1 1 380px; min-width: 0; display: flex; justify-content: center; position: relative">
+<div class="pv-photo" style="position: relative; width: 420px; max-width: 100%; height: 540px; border-radius: 28px 28px 999px 999px; overflow: hidden; background: #24453B; box-shadow: 0 40px 80px -30px rgba(0,0,0,.6)">
+<img src="assets/class-teaching.webp" alt="Chiara guiding a student one-on-one with a singing bowl" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%">
+</div>
+<div class="float" style="position: absolute; right: 0; top: 48px; background: #F4EEE4; color: #16302A; border-radius: 16px; padding: 12px 18px; box-shadow: 0 20px 40px -18px rgba(0,0,0,.5); font-size: 14px; font-weight: 700; display: flex; align-items: center; gap: 10px">
+<span style="width: 10px; height: 10px; border-radius: 50%; background: #C9A45C; display: inline-block"></span>Just you &amp; Chiara</div>
+</div>
+<div style="flex: 1 1 500px; min-width: 0; display: flex; flex-direction: column; gap: 26px">
+<span style="font-size: 13px; letter-spacing: .18em; text-transform: uppercase; color: #C9A45C; font-weight: 700">Tailored 1-on-1 sessions</span>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: clamp(2.4rem, 4vw, 3.6rem); line-height: 1.05">Your practice, <em style="color: #C9A45C">built around you.</em></h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.7; color: #CFC8BA; max-width: 560px">Want more personal guidance? Chiara offers private sessions shaped around your body, your goals and your schedule, so every minute is spent on what you need.</p>
+<div style="display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; gap: 14px; align-items: flex-start"><span style="flex: 0 0 auto; width: 36px; height: 36px; border-radius: 50%; background: rgba(201,164,92,.14); display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C9A45C" stroke-width="1.8" aria-hidden="true"><path d="M5 12l4 4 10-10"></path></svg></span><div style="display: flex; flex-direction: column; gap: 2px"><span style="font-weight: 700; font-size: 16px; color: #F4EEE4">A plan made for you</span><span style="font-size: 14px; line-height: 1.55; color: #CFC8BA">Hatha, Yin, breathwork and Yoga Nidra, blended to suit your level and goals.</span></div></div>
+<div style="display: flex; gap: 14px; align-items: flex-start"><span style="flex: 0 0 auto; width: 36px; height: 36px; border-radius: 50%; background: rgba(201,164,92,.14); display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C9A45C" stroke-width="1.8" aria-hidden="true"><path d="M5 12l4 4 10-10"></path></svg></span><div style="display: flex; flex-direction: column; gap: 2px"><span style="font-weight: 700; font-size: 16px; color: #F4EEE4">Full attention, every session</span><span style="font-size: 14px; line-height: 1.55; color: #CFC8BA">Gentle corrections and guidance you can’t get in a group class.</span></div></div>
+<div style="display: flex; gap: 14px; align-items: flex-start"><span style="flex: 0 0 auto; width: 36px; height: 36px; border-radius: 50%; background: rgba(201,164,92,.14); display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C9A45C" stroke-width="1.8" aria-hidden="true"><path d="M5 12l4 4 10-10"></path></svg></span><div style="display: flex; flex-direction: column; gap: 2px"><span style="font-weight: 700; font-size: 16px; color: #F4EEE4">At your own pace</span><span style="font-size: 14px; line-height: 1.55; color: #CFC8BA">Whether you want calm, flexibility, better sleep or stress relief.</span></div></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<div style="flex: 1 1 150px; display: flex; flex-direction: column; gap: 6px; padding: 16px; border: 1px solid rgba(201,164,92,.3); border-radius: 16px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 28px; color: #C9A45C; line-height: 1">01</span><span style="font-size: 14px; color: #F4EEE4; font-weight: 600">Send Chiara a message</span></div>
+<div style="flex: 1 1 150px; display: flex; flex-direction: column; gap: 6px; padding: 16px; border: 1px solid rgba(201,164,92,.3); border-radius: 16px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 28px; color: #C9A45C; line-height: 1">02</span><span style="font-size: 14px; color: #F4EEE4; font-weight: 600">Talk through your goals</span></div>
+<div style="flex: 1 1 150px; display: flex; flex-direction: column; gap: 6px; padding: 16px; border: 1px solid rgba(201,164,92,.3); border-radius: 16px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 28px; color: #C9A45C; line-height: 1">03</span><span style="font-size: 14px; color: #F4EEE4; font-weight: 600">Begin your tailored practice</span></div>
+</div>
+<p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 22px; line-height: 1.4; color: #F4EEE4">“I have switched from one session per week to four sessions a week.” <span style="font-family: 'Manrope', sans-serif; font-style: normal; font-size: 13px; color: #CFC8BA">— Art Norins, Google review</span></p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="mailto:beoneyoga01@gmail.com?subject=1-on-1%20yoga%20sessions%20with%20Chiara" class="btn" style="background: #C9A45C; color: #16302A; text-decoration: none; font-weight: 700; font-size: 16px; padding: 16px 28px; border-radius: 999px; min-height: 48px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px">Enquire about 1-on-1
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<a href="https://www.facebook.com/share/1dEY4jGhot/" target="_blank" rel="noopener" class="btn" style="border: 1.5px solid rgba(244,238,228,.5); color: #F4EEE4; text-decoration: none; font-weight: 700; font-size: 15px; padding: 15px 24px; border-radius: 999px; min-height: 48px; box-sizing: border-box; display: inline-flex; align-items: center">Message on Facebook</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- UPCOMING FREE WEBINAR -->
+<section id="webinar" style="padding: 80px 0">
+<div style="max-width: 1100px; margin: 0 auto; padding: 0 32px">
+<div class="wb-card" style="background: #FBF8F2; border: 1px solid #E3DACB; border-radius: 24px; padding: 16px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px; box-shadow: 0 20px 40px -32px rgba(22,48,42,.4)">
+<div style="flex: 0 0 auto; width: 112px; background: #16302A; color: #F4EEE4; border-radius: 56px 56px 16px 16px; padding: 18px 8px 14px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 2px">
+<span style="font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: #C9A45C; font-weight: 700"><span data-f="monthShort"></span></span>
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 52px; line-height: .95; font-weight: 500"><span data-f="dayNum"></span></span>
+<span style="font-size: 12px; color: #CFC8BA"><span data-f="timeShort"></span> IST</span>
+</div>
+<div style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<span style="display: inline-flex; align-items: center; gap: 8px; font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: #7A5C26; font-weight: 700"><span class="pulse" style="width: 8px; height: 8px; border-radius: 50%; background: #C9A45C; display: inline-block"></span>Upcoming free webinar</span>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 28px; line-height: 1.15">Breathe. Move. Unwind. <em>Live with Chiara.</em></h2>
+<span style="font-size: 13px; color: #4E5F57"><span data-f="weekday"></span> · 60 min · Beginner friendly · Link sent by email &amp; WhatsApp</span>
+</div>
+<div data-show="upcoming" style="display: contents">
+<div style="flex: 0 0 auto; display: flex; gap: 6px" role="timer" aria-label="Time until the webinar starts">
+<div style="background: #F4EEE4; border-radius: 12px; width: 60px; padding: 8px 0; display: flex; flex-direction: column; align-items: center; gap: 2px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 600; line-height: 1"><span data-cd="d">00</span></span><span style="font-size: 10px; letter-spacing: .12em; text-transform: uppercase; color: #4E5F57">Days</span></div>
+<div style="background: #F4EEE4; border-radius: 12px; width: 60px; padding: 8px 0; display: flex; flex-direction: column; align-items: center; gap: 2px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 600; line-height: 1"><span data-cd="h">00</span></span><span style="font-size: 10px; letter-spacing: .12em; text-transform: uppercase; color: #4E5F57">Hrs</span></div>
+<div style="background: #F4EEE4; border-radius: 12px; width: 60px; padding: 8px 0; display: flex; flex-direction: column; align-items: center; gap: 2px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 600; line-height: 1"><span data-cd="m">00</span></span><span style="font-size: 10px; letter-spacing: .12em; text-transform: uppercase; color: #4E5F57">Min</span></div>
+<div style="background: #F4EEE4; border-radius: 12px; width: 60px; padding: 8px 0; display: flex; flex-direction: column; align-items: center; gap: 2px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 600; line-height: 1"><span data-cd="s">00</span></span><span style="font-size: 10px; letter-spacing: .12em; text-transform: uppercase; color: #4E5F57">Sec</span></div>
+</div>
+</div>
+<div data-show="past" style="display: none">
+<p style="margin: 0; font-size: 14px; font-weight: 600">This session has started. Register to hear about the next one.</p>
+</div>
+<a href="#register" class="btn" style="flex: 0 0 auto; background: #16302A; color: #F4EEE4; text-decoration: none; font-weight: 700; font-size: 15px; padding: 14px 22px; border-radius: 999px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; gap: 8px">Book my seat
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+</div>
+</div>
+</section>
+
+<!-- REGISTER CTA -->
+<section id="register" style="background: #16302A; color: #F4EEE4; padding: 104px 0; position: relative; overflow: hidden">
+<div class="ring" style="position: absolute; right: -160px; top: -160px; width: 520px; height: 520px; border-radius: 50%; border: 1px solid rgba(201,164,92,.35)" aria-hidden="true"></div>
+<div style="position: relative; max-width: 1240px; margin: 0 auto; padding: 0 32px; display: flex; flex-wrap: wrap; gap: 64px; align-items: center">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
+<span style="font-size: 13px; letter-spacing: .18em; text-transform: uppercase; color: #C9A45C; font-weight: 700">Free · Live · Online</span>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: clamp(2.6rem, 4.5vw, 4rem); line-height: 1.02">Your mat is waiting.<br><em style="color: #C9A45C">Save your seat.</em></h2>
+<div style="display: flex; flex-direction: column; gap: 14px; font-size: 16px; color: #CFC8BA">
+<span style="display: flex; gap: 12px; align-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C9A45C" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg><span data-f="dateLong"></span></span>
+<span style="display: flex; gap: 12px; align-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C9A45C" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg><span data-f="timeShort"></span> IST · 60 minutes</span>
+<span style="display: flex; gap: 12px; align-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C9A45C" stroke-width="1.8" aria-hidden="true"><path d="M5 12l4 4 10-10"></path></svg>Just a mat, water and a quiet corner</span>
+</div>
+<img class="reg-photo" src="assets/meditation.webp" alt="Chiara meditating on a rock by the Ganges" loading="lazy" style="display: block; width: 100%; max-width: 520px; height: 260px; object-fit: cover; object-position: 50% 45%; border-radius: 24px; border: 1px solid rgba(201,164,92,.35)">
+</div>
+
+<div class="reg-card" style="flex: 1 1 420px; min-width: 0; background: #F4EEE4; color: #1F3A32; border-radius: 28px; padding: 40px; box-sizing: border-box">
+<div id="reg-form-wrap">
+<form id="reg-form" action="https://formsubmit.co/beoneyoga01@gmail.com" method="POST" style="display: flex; flex-direction: column; gap: 18px" aria-label="Register for the free webinar">
+<h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 32px; font-weight: 600">Reserve my free spot</h3>
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 600">Full name
+<input type="hidden" name="_subject" value="New free webinar registration">
+<input type="hidden" name="_template" value="table">
+<input type="text" name="_honey" style="display: none" tabindex="-1" autocomplete="off" aria-hidden="true">
+<input type="text" name="name" required autocomplete="name" placeholder="Your name" style="font: inherit; font-weight: 400; font-size: 16px; padding: 14px 16px; border-radius: 14px; border: 1px solid #CDBFA8; background: #FBF8F2; color: #1F3A32; min-height: 48px; box-sizing: border-box"></label>
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 600">Email
+<input type="email" name="email" required autocomplete="email" placeholder="you@example.com" style="font: inherit; font-weight: 400; font-size: 16px; padding: 14px 16px; border-radius: 14px; border: 1px solid #CDBFA8; background: #FBF8F2; color: #1F3A32; min-height: 48px; box-sizing: border-box"></label>
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 600">WhatsApp number
+<input type="tel" name="phone" required autocomplete="tel" placeholder="+91" style="font: inherit; font-weight: 400; font-size: 16px; padding: 14px 16px; border-radius: 14px; border: 1px solid #CDBFA8; background: #FBF8F2; color: #1F3A32; min-height: 48px; box-sizing: border-box"></label>
+<button type="submit" id="reg-submit" class="btn" style="margin-top: 6px; font: inherit; font-weight: 700; font-size: 16px; background: #16302A; color: #F4EEE4; border: none; border-radius: 999px; padding: 18px 28px; min-height: 52px; cursor: pointer">Yes, save my free seat</button>
+<p id="reg-error" role="alert" hidden style="margin: 0; font-size: 14px; color: #8A2E1F; text-align: center">Something went wrong. Please try again, or email beoneyoga01@gmail.com.</p>
+<span style="font-size: 13px; color: #4E5F57; text-align: center">No spam. The joining link arrives by email and WhatsApp.</span>
+</form>
+</div>
+<div id="reg-done" hidden>
+<div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 16px; padding: 32px 0">
+<div class="pulse" style="width: 72px; height: 72px; border-radius: 50%; background: #C9A45C; display: flex; align-items: center; justify-content: center">
+<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#16302A" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 12l4 4 10-10"></path></svg>
+</div>
+<h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 34px; font-weight: 600">You're in. Namaste.</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4E5F57; max-width: 340px">Your seat is saved. Watch your inbox and WhatsApp for the joining link before the session.</p>
+<button type="button" id="reg-again" style="font: inherit; font-size: 14px; font-weight: 600; background: none; border: none; color: #1F3A32; text-decoration: underline; padding: 12px; min-height: 44px; cursor: pointer">Register someone else</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<footer style="background: #122823; color: #A9B5AE; font-size: 13px">
+<div style="max-width: 1240px; margin: 0 auto; padding: 32px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px">
+<span style="display: inline-flex; align-items: center; gap: 12px"><img src="assets/logo.webp" alt="" style="height: 40px; width: auto">© 2026 Beoneyoga. All rights reserved.</span>
+<span style="display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px 20px">
+<a href="mailto:beoneyoga01@gmail.com" style="color: #CFC8BA; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; min-height: 44px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C9A45C" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg>beoneyoga01@gmail.com</a>
+<a href="https://www.facebook.com/share/1dEY4jGhot/" target="_blank" rel="noopener" style="color: #CFC8BA; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; min-height: 44px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C9A45C" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"></path></svg>Facebook</a>
+<a href="https://share.google/chFdcQTISBRpvl44v" target="_blank" rel="noopener" style="color: #CFC8BA; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; min-height: 44px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C9A45C" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6-5.3-3-5.3 3 1.2-6L3.4 9.3l6-.7z"></path></svg>Google reviews</a>
+</span>
+</div>
+</footer>
+
+</div>
+<script>
+(function () {
+  // ===== EDIT THE WEBINAR DATE & TIME HERE (India time) =====
+  var WEBINAR_START = '2026-12-06T18:30:00+05:30';
+  // ==========================================================
+  var start = new Date(WEBINAR_START);
+  function fmt(o) { return new Intl.DateTimeFormat('en-IN', Object.assign({ timeZone: 'Asia/Kolkata' }, o)).format(start); }
+  var vals = {
+    dateLong: fmt({ weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }),
+    dateShort: fmt({ day: 'numeric', month: 'short' }),
+    dayNum: fmt({ day: 'numeric' }),
+    monthShort: fmt({ month: 'short' }),
+    weekday: fmt({ weekday: 'long' }),
+    timeShort: fmt({ hour: 'numeric', minute: '2-digit', hour12: true }).toUpperCase()
+  };
+  document.querySelectorAll('[data-f]').forEach(function (el) { el.textContent = vals[el.getAttribute('data-f')]; });
+  var cd = { d: [], h: [], m: [], s: [] };
+  document.querySelectorAll('[data-cd]').forEach(function (el) { cd[el.getAttribute('data-cd')].push(el); });
+  function pad(n) { return String(n).padStart(2, '0'); }
+  var timer;
+  function tick() {
+    var diff = Math.max(0, start.getTime() - Date.now());
+    var v = { d: Math.floor(diff / 86400000), h: Math.floor(diff / 3600000) % 24, m: Math.floor(diff / 60000) % 60, s: Math.floor(diff / 1000) % 60 };
+    Object.keys(cd).forEach(function (k) { cd[k].forEach(function (el) { el.textContent = pad(v[k]); }); });
+    if (diff <= 0) {
+      document.querySelectorAll('[data-show="upcoming"]').forEach(function (el) { el.style.display = 'none'; });
+      document.querySelectorAll('[data-show="past"]').forEach(function (el) { el.style.display = ''; });
+      clearInterval(timer);
+    }
+  }
+  tick(); timer = setInterval(tick, 1000);
+
+  var v = document.getElementById('intro-video');
+  if (v) { v.muted = true; var p = v.play && v.play(); if (p && p.catch) p.catch(function () {}); }
+
+  var cards = document.querySelectorAll('.reveal');
+  var sec = document.getElementById('practices');
+  function show() { cards.forEach(function (c) { c.classList.add('on'); }); }
+  if ('IntersectionObserver' in window && sec) {
+    var io = new IntersectionObserver(function (es) { if (es.some(function (e) { return e.isIntersecting; })) { show(); io.disconnect(); } }, { threshold: 0.12 });
+    io.observe(sec);
+  } else { show(); }
+
+  var form = document.getElementById('reg-form'), wrap = document.getElementById('reg-form-wrap'), done = document.getElementById('reg-done');
+  var btn = document.getElementById('reg-submit'), err = document.getElementById('reg-error');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    err.hidden = true; btn.disabled = true; var label = btn.textContent; btn.textContent = 'Saving your seat…';
+    fetch('https://formsubmit.co/ajax/beoneyoga01@gmail.com', { method: 'POST', headers: { 'Accept': 'application/json' }, body: new FormData(form) })
+      .then(function (r) { if (!r.ok) throw new Error(); return r.json(); })
+      .then(function () { form.reset(); wrap.hidden = true; done.hidden = false; })
+      .catch(function () { err.hidden = false; })
+      .then(function () { btn.disabled = false; btn.textContent = label; });
+  });
+  document.getElementById('reg-again').addEventListener('click', function () { done.hidden = true; wrap.hidden = false; });
+})();
+</script>
+</body>
+</html>
